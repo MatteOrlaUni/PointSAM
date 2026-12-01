@@ -9,10 +9,7 @@ pushd "%~dp0" 2>nul
 :: ==============================================================================
 
 :: 1. Percorso COMPLETO al file della nuvola (.las o .ply)
-::    Esempi:
-::      set INPUT=demo\static\models\scene.ply
-::      set INPUT=C:\Utenti\Matteo\Documenti\rilievo_bosco.las
-set INPUT=demo\static\models\ticino2.las
+set INPUT=demo\static\models\vallombrosa4.las
 
 :: 2. Soglia massima di punti (sfoltimento automatico se superato)
 ::    - 0     : ADATTIVO AUTOMATICO (consigliato: adatta densita' ed estensione alla scena)
